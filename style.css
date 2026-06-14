@@ -1,0 +1,416 @@
+body {
+    display: flex;
+    /*width: 1280px;
+    height: 832px;*/
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0;
+    background: #fff;
+}
+
+#app {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: flex-start;
+    flex-shrink: 0;
+    align-self: stretch;
+    background: #02070d;
+}
+
+#login-container {
+    display: flex;
+    width: 616px;
+    padding: 56px;
+    flex-direction: column;
+    align-items: flex-start;
+
+    height: 100%;
+    box-sizing: border-box;
+    /*background-color: #454545;*/
+}
+
+#logo {
+    display: flex;
+    padding-bottom: 48px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+#login-form-container {
+    display: flex;
+    width: 100%;
+    height: 616px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    align-self: stretch;
+    /*background-color: #454545;*/
+}
+
+#login-form-content {
+    display: flex;
+    width: 100%;
+    max-width: 400px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#login-form-title {
+    display: flex;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+#title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+#title h3 {
+    color: #fff;
+    font-family: Ubuntu;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0;
+}
+
+#subtitle {
+    display: flex;
+    width: 100%;
+    height: 24px;
+    padding-top: 4px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#subtitle p {
+    color: #797f88;
+    font-family: Ubuntu;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px; /* 125% */
+    margin: 0;
+}
+
+form {
+    display: flex;
+    width: 100%;
+    height: 360.324px;
+    padding-top: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#email-input {
+    display: flex;
+    width: 100%;
+    height: auto;
+    padding-bottom: 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+#password-input {
+    display: flex;
+    width: 100%;
+    height: auto;
+    padding-bottom: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+input {
+    display: flex;
+    width: 100%;
+    height: auto;
+    padding: 14px 16px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    flex-shrink: 0;
+    border-radius: 4px;
+    border: 0.909px solid #333b42;
+    background: #21262b;
+    color: #5f656e;
+    font-family: Ubuntu;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    box-sizing: border-box;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    color: #797f88;
+    font-family: Ubuntu;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 133.333% */
+}
+
+#password-input img {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-end;
+    align-self: self-end;
+    position: relative;
+    top: -50%;
+    transform: translateY(50%);
+    right: 19px;
+    cursor: pointer;
+}
+
+#other-actions {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    padding-bottom: 32px;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+#other-actions input {
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    margin: 0;
+    padding: 0;
+    border: 0.909px solid #797f88;
+}
+
+#other-actions label {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    gap: 8px;
+    color: #797f88;
+    font-family: Ubuntu;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#other-actions a {
+    color: #007aff;
+    text-align: center;
+    font-family: Ubuntu;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration: none;
+}
+
+#other-actions a:hover {
+    text-decoration: underline;
+}
+
+form button {
+    display: flex;
+    margin-bottom: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    padding: 13.726px 0 14.27px 0;
+    justify-content: center;
+    align-items: center;
+    border-radius: 52px;
+    background: #007aff;
+    color: #fff;
+    text-align: center;
+    font-family: Ubuntu;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #005bb5;
+}
+
+#register-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    align-self: stretch;
+}
+
+#register-link span {
+    color: #797f88;
+    font-family: Ubuntu;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#register-link a {
+    color: #007aff;
+    text-align: center;
+    font-family: Ubuntu;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration: none;
+}
+
+#register-link a:hover {
+    text-decoration: underline;
+}
+
+#comments {
+    display: flex;
+    width: 100%;
+    padding: 26px 64px;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1 0 0;
+    align-self: stretch;
+
+    background:
+        linear-gradient(
+            90deg,
+            #02070d 0%,
+            rgba(2, 7, 13, 0.15) 50%,
+            rgba(1, 3, 6, 0.11) 62.5%,
+            rgba(0, 1, 2, 0.08) 75%,
+            rgba(0, 0, 0, 0.04) 87.5%,
+            rgba(0, 0, 0, 0) 100%
+        ),
+        url("resources/background.jpg") lightgray 50% / cover no-repeat;
+}
+
+#comment-container {
+    display: flex;
+    padding: 20px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    border-radius: 12px;
+    border: 0.909px solid rgba(255, 255, 255, 0.1);
+    background: rgba(2, 7, 13, 0.55);
+}
+
+#comment-container p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    align-self: stretch;
+    overflow: hidden;
+    color: #d7dde4;
+    text-overflow: ellipsis;
+    font-family: Ubuntu;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 160% */
+}
+
+.comment-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    align-self: stretch;
+}
+
+.comment-author #profile-icon {
+    display: flex;
+    width: 36px;
+    height: 36px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15252000px;
+    background: linear-gradient(
+        135deg,
+        #0053ff 0%,
+        #005aff 7.14%,
+        #0060ff 14.29%,
+        #06f 21.43%,
+        #006cff 28.57%,
+        #0072ff 35.71%,
+        #0078ff 42.86%,
+        #007dff 50%,
+        #0083ff 57.14%,
+        #08f 64.29%,
+        #008dff 71.43%,
+        #0092ff 78.57%,
+        #0097ff 85.71%,
+        #009cff 92.86%,
+        #00a1ff 100%
+    );
+    color: #fff;
+    text-align: center;
+    font-family: Ubuntu;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 21px; /* 150% */
+}
+
+#comment-authon-titles {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1 0 0;
+}
+
+#comment-authon-titles #name {
+    color: #d7dde4;
+    font-family: Ubuntu;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 18px; /* 138.462% */
+}
+
+#comment-authon-titles #title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    align-self: stretch;
+    overflow: hidden;
+    color: rgba(209, 221, 235, 0.5);
+    text-overflow: ellipsis;
+    font-family: Ubuntu;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 133.333% */
+}
